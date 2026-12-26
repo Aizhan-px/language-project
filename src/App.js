@@ -1,13 +1,12 @@
 import './App.css';
-import Card from './components/Card';
 import Header from './components/Header';
 import Table from './components/Table';
 import Footer from './components/Footer';
-import Carusel from './components/Carusel';
 import NoMatch from './components/NoMatch';
-import {BrowserRouter as Router,Routes,Route,Link
+import {BrowserRouter as Router,Routes,Route
 } from "react-router-dom";
-import WordElements from './components/WordElements';
+import WordElements from './features/words/WordElements';
+import Carousel from "./components/Carousel";
 
 
 
@@ -21,7 +20,7 @@ const words =[
   {
     id:2,
     english:'flower',
-    transcription:'/ˈflaʊɚ/',
+    transcription:'/ˈflawe/',
     russian: 'Цветы',
   },
   {
@@ -36,7 +35,7 @@ const words =[
     transcription:'/ˈpaɪˌnæpəl/',
     russian: 'Ананас',
   },
-
+//component
   {
     id:5,
     english:'lemon',
@@ -163,12 +162,6 @@ const words =[
     transcription:'/kəmˈpætəbə/',
     russian: 'совместимый',
   },
-  {
-    id:26,
-    english:'lomponent',
-    transcription:'/ˈkəmˈpoʊnənt/',
-    russian: 'компонент',
-  },
 ]
 
 
@@ -180,27 +173,21 @@ function App() {
     <Router>
     <div className="App">
      <Header/>
-   
-
       <Routes>
-          <Route path="/game" element={<Carusel wordsData={words}/>} />
+          <Route path="/game" element={<Carousel wordsData={words}/>} />
           <Route path="/" element={<Table wordsData={words}/>} />
           <Route path="/cards" element={<WordElements words={words}/>} /> 
           <Route path="/*"  element={<NoMatch/>}/>
     </Routes>
+        <Carousel/>
 
      <Footer/>
      </div>
      </Router>
-     
   );
 }
 
 
 export default App;
-
-
-
-
 
 

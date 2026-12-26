@@ -1,0 +1,27 @@
+.Footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0c8a50;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+    padding: 12px 24px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footerInner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+}
+
+.innerText {
+    color: inherit;
+}

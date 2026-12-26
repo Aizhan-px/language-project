@@ -1,6 +1,4 @@
-import { getNodeText } from '@testing-library/react';
-import { useState } from 'react';
-import './CardWrapper.css';
+import '../../components/style/CardWrapper.css';
 
 function CardWrapper({children,showNextCard,showPreviousCard,position,wordsData,count}) {
    
@@ -15,9 +13,9 @@ return(
 
         </div>
         <div className="cardWrapper">
-            <button onClick={showPreviousCard}>Left...</button>
+            <button onClick={showPreviousCard}>Previous</button>
             {children} 
-            <button onClick={showNextCard}>Right...</button>
+            <button onClick={showNextCard}>Next</button>
         </div>
         
         <div className="quantityWords">

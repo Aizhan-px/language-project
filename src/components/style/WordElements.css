@@ -1,0 +1,10 @@
+.cardsArray {
+    margin: 40px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+
+    max-width: 1200px;
+    color: #5a5a5a;
+}

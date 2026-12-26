@@ -1,0 +1,19 @@
+.word {
+    float: left;
+}
+
+.table {
+    display: flex;
+    flex-direction: column;
+
+    width: 80%;
+    margin: 20px auto;
+
+    gap: 8px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}

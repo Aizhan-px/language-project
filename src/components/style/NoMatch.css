@@ -1,0 +1,41 @@
+.not-found-page {
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: #fff;
+
+    background: linear-gradient(135deg, #0b1020, #1c2a5a);
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 40px 60px;
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+}
+
+.overlay a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+
+    background-color: #2b2e86;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 999px;
+
+    transition: 0.2s ease;
+}
+
+.overlay a:hover {
+    background-color: #1f1a8f;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(4, 10, 167, 0.4);
+}

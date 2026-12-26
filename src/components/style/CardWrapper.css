@@ -1,0 +1,52 @@
+.cardWrapper {
+    margin: 80px auto 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+
+    max-width: 600px;
+    padding: 16px 24px;
+
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.cardWrapper button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    background: #0c8a50;
+    color: white;
+
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.cardWrapper button:hover {
+    background: #1f2937;
+    transform: translateY(-1px);
+}
+
+.cardWrapper button:active {
+    transform: translateY(0);
+}
+
+.Counter {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    color: rgba(43, 54, 71, 0.29);
+    opacity: 0.8;
+}
+
+.quantityWords {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #6b7280;
+}

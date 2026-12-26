@@ -1,31 +1,29 @@
-import React from 'react'
+import React, {useState} from 'react'
 import TableRow from './TableRow'
 
 
-function Table({wordsData}) {
-    console.log(wordsData)
+function Table({ wordsData }) {
+
     return (
-  <table border>
-    <thead >
-    <tr>
-     <th>id</th>
-     <th>english</th>  
-     <th>transcription</th>
-     <th>russian</th>
-     <th>Edit</th>
-   </tr>
-    </thead>
-    <tbody>
-        {
-            wordsData.map((word)=>{
-                return(
-                    <TableRow wordData={word}/>
-                )
-            })
-        }
-    </tbody>
- </table>
-    )
-    }
+        <table>
+            <thead>
+            <tr>
+                <th>id</th>
+                <th>english</th>
+                <th>transcription</th>
+                <th>russian</th>
+                <th>Edit</th>
+            </tr>
+            </thead>
+
+            <tbody>
+            {wordsData.map((word) => (
+                <TableRow key={word.id} wordData={word} />
+            ))}
+            </tbody>
+        </table>
+    );
+}
 
 export default Table;
+

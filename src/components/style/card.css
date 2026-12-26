@@ -1,5 +1,6 @@
 .card {
     margin: 0 auto;
+    padding: 20px;
     display: flex;
    
 }
@@ -13,17 +14,23 @@
 
   .separate-cards {
   display: flex; 
-  width: 140px;
+  width: 250px;
   flex-direction: column;
   align-items: center; 
   padding: 10px;
-  border: 1px solid rgb(121, 125, 121);
+  border: 10px solid rgb(135, 206, 152);
   background-color: rgb(176 230 173 / 41%);
   border-radius: 16px;
-  box-shadow: 0 2px 0 rgb(121, 125, 121);
+  box-shadow: 2px 2px 2px 2px rgb(222, 243, 100);
   box-sizing: border-box;
   cursor: pointer;
-
   }
 
+.cardsArray {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
 
+    justify-content: center;
+    padding: 24px;
+}

@@ -1,8 +1,7 @@
 import React from 'react';
-import './Header.css';
-import {
-   BrowserRouter as Router,Routes,Route,Link} from "react-router-dom";
-   import Image from './panda_logo.png';
+import './style/Header.css';
+import {Link} from "react-router-dom";
+
 
 
 
@@ -10,21 +9,22 @@ import {
 export default function Header() {
 return (
 <header className='header'>
-   <div className='logoImg'>
-   <a href='https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web/JavaScript_basics'><img src={Image} className='Logo' alt='logo' width={50}/></a>
-   </div>
-   
+    <div className="logo">
+        <Link to="/" className="logoText">
+            Lexi <span>Learn</span>
+        </Link>
+    </div>
 
    <nav className='nav'>
           <ul>
-            <li>
-              <Link to="/">Table</Link>
+            <li >
+              <Link to="/">TABLE</Link>
             </li>
             <li>
-              <Link to="/game">Game</Link>
+              <Link to="/game">GAME</Link>
             </li>
             <li>
-              <Link to="/cards">Cards</Link>
+              <Link to="/cards">CARD</Link>
             </li>
           </ul>
         </nav>
