@@ -42,7 +42,7 @@ function handleCancel() {
 const  isButtonDisaibled=Object.values(errors).some((element)=> element)
 
     return (
-        <tr>
+        <tr className="table-row">
         <td>{wordData.id}</td>
         {
             isPressed ? (
@@ -52,7 +52,7 @@ const  isButtonDisaibled=Object.values(errors).some((element)=> element)
                             name='english'
                             onChange={handleChange}
                             value={value.english}
-                            className={errors.english ?  'border":"1px solid red':''}
+                            className={errors.english ? 'errorBorder' : ''}
                     />
                 </td>
                 <td>

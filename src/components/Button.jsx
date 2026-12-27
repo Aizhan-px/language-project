@@ -1,9 +1,12 @@
-import React from 'react'
+import React from 'react';
+import './Button.css';
 
 function Button(props) {
     return (
-        <button style={{'color':'white','background':'orange','padding':'5px 10px'}}>{props.text} </button>
-    )
-    }
+        <button className="custom-button">
+            {props.text}
+        </button>
+    );
+}
 
 export default Button;

@@ -1,11 +1,11 @@
-import React, {useState} from 'react'
 import TableRow from './TableRow'
+import "./style/Table.css"
 
 
 function Table({ wordsData }) {
 
     return (
-        <table>
+        <table className="table">
             <thead>
             <tr>
                 <th>id</th>

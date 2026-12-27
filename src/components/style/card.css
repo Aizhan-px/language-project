@@ -1,36 +1,64 @@
-.card {
-    margin: 0 auto;
-    padding: 20px;
+.separate-cards {
     display: flex;
-   
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    width: 250px;
+    min-height: 200px;
+    padding: 24px;
+
+    border: 1px solid #d5e6d9;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #ffffff, #f0f8f1);
+
+    box-shadow: 0 4px 12px rgba(35, 75, 45, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.words{
-    margin: 5px;
-    border: 1px solid #ccc;
-    float: left;
-    width: 180px;
-  }
+.separate-cards:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(35, 75, 45, 0.13);
+}
 
-  .separate-cards {
-  display: flex; 
-  width: 250px;
-  flex-direction: column;
-  align-items: center; 
-  padding: 10px;
-  border: 10px solid rgb(135, 206, 152);
-  background-color: rgb(176 230 173 / 41%);
-  border-radius: 16px;
-  box-shadow: 2px 2px 2px 2px rgb(222, 243, 100);
-  box-sizing: border-box;
-  cursor: pointer;
-  }
+.english-word {
+    color: #176b40;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.transcription {
+    color: #89958b;
+    font-size: 15px;
+}
+
+.russian-word {
+    color: #333;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.separate-cards button {
+    padding: 8px 22px;
+    border: 1px solid #238653;
+    border-radius: 20px;
+    background: #238653;
+    color: white;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.separate-cards button:hover {
+    background: #176b40;
+}
 
 .cardsArray {
     display: flex;
     flex-wrap: wrap;
-    gap: 16px;
-
     justify-content: center;
-    padding: 24px;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
 }

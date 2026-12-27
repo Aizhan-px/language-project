@@ -5,13 +5,9 @@ import Card from "../card/Card";
     function WordElements({words}) {
       return (
         <div className="cardsArray" >
-        {
-            words.map((word)=> {
-                return(
-                    <Card word={word}/>
-                )
-            })
-        }
+            {words.map((word) => (
+                <Card key={word.id} word={word} />
+            ))}
         </div>
       )
     }

@@ -1,19 +1,55 @@
 .word {
-    float: left;
+    margin: 10px;
+    text-align: center;
 }
 
 .table {
-    display: flex;
-    flex-direction: column;
-
     width: 80%;
-    margin: 20px auto;
+    margin: 24px auto;
 
-    gap: 8px;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+.table {
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
 }
 
-th, td {
-    padding: 12px;
-    border-bottom: 1px solid #ddd;
+th,
+td {
+    padding: 14px 18px;
+    border-bottom: 1px solid #e5eee7;
     text-align: left;
+}
+
+th {
+    background: rgba(212, 51, 237, 0.64);
+    color: #fff;
+    font-weight: 600;
+}
+
+tr:hover td {
+    background: #f3faf4;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+@media (max-width: 600px) {
+    .table {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 10px;
+    }
 }

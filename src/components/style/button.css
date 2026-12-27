@@ -1,0 +1,13 @@
+.custom-button {
+    color: white;
+    background: #176b40;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.custom-button:hover {
+    background: #125532;
+}

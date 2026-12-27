@@ -1,41 +1,67 @@
 .not-found-page {
-    width: 100vw;
-    height: 100vh;
-
+    position: relative;
+    min-height: 100vh;
     display: flex;
-    flex-direction: column;
     justify-content: center;
     align-items: center;
+    overflow: hidden;
 
-    text-align: center;
-    color: #fff;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
 
-    background: linear-gradient(135deg, #0b1020, #1c2a5a);
+.not-found-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: inherit;
+    background-position: center;
+    background-size: cover;
+    filter: blur(20px);
+    transform: scale(1.05);
 }
 
 .overlay {
-    background-color: rgba(0, 0, 0, 0.4);
+    position: relative;
+    z-index: 1;
     padding: 40px 60px;
-    border-radius: 16px;
-    backdrop-filter: blur(8px);
+    text-align: center;
+    color: #ffffff;
+
+}
+.overlay h1 {
+   color: #f8a7a7;
+    font-size: 28px;
+    gap: 16px;
+}
+
+.overlay h3 {
+    font-size: 48px;
+    gap: 16px;
 }
 
 .overlay a {
+    margin-top: 24px;
     display: inline-block;
-    margin-top: 20px;
-    padding: 10px 20px;
-
-    background-color: #2b2e86;
+    padding: 13px 28px;
+    background: #49b7d6;
     color: white;
-
+    font-weight: 600;
     text-decoration: none;
-    border-radius: 999px;
-
+    border-radius: 30px;
     transition: 0.2s ease;
 }
 
 .overlay a:hover {
-    background-color: #1f1a8f;
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(4, 10, 167, 0.4);
+    background: #176b40;
+    transform: translateY(-3px);
+}
+
+
+@media (max-width: 600px) {
+    .overlay {
+        padding: 30px 24px;
+    }
 }

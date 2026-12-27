@@ -1,8 +1,6 @@
 import '../../components/style/CardWrapper.css';
 
 function CardWrapper({children,showNextCard,showPreviousCard,position,wordsData,count}) {
-   
-
 
     
 return(
